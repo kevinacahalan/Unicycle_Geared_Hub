@@ -1,0 +1,413 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "u_in",
+    "expression": "25.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "u_mm",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "m_g",
+    "expression": "1 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Axle Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-3.375*u_in",
+      "0*u_in"
+     ],
+     [
+      "-3.375*u_in",
+      "0.3193*u_in"
+     ],
+     [
+      "-2.1683*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "-1.653*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "-1.653*u_in",
+      "0.3189*u_in"
+     ],
+     [
+      "-1.6097*u_in",
+      "0.3189*u_in"
+     ],
+     [
+      "-1.6097*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "-0.5*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "-0.5*u_in",
+      "0.68665*u_in"
+     ],
+     [
+      "-0.25*u_in",
+      "0.68665*u_in"
+     ],
+     [
+      "-0.25*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "1.6097*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "1.6097*u_in",
+      "0.3189*u_in"
+     ],
+     [
+      "1.653*u_in",
+      "0.3189*u_in"
+     ],
+     [
+      "1.653*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "2.1683*u_in",
+      "0.33465*u_in"
+     ],
+     [
+      "3.375*u_in",
+      "0.3193*u_in"
+     ],
+     [
+      "3.375*u_in",
+      "0*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Axle Profile",
+    "axis": "x",
+    "name": "Axle",
+    "body_name": "Axle"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "-3.45*u_in",
+    "name": "Taper L End"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-0.24738*u_in",
+      "-0.24738*u_in"
+     ],
+     [
+      "0.24738*u_in",
+      "-0.24738*u_in"
+     ],
+     [
+      "0.24738*u_in",
+      "0.24738*u_in"
+     ],
+     [
+      "-0.24738*u_in",
+      "0.24738*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "-2.1*u_in",
+    "name": "Taper L Root"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-0.29452*u_in",
+      "-0.29452*u_in"
+     ],
+     [
+      "0.29452*u_in",
+      "-0.29452*u_in"
+     ],
+     [
+      "0.29452*u_in",
+      "0.29452*u_in"
+     ],
+     [
+      "-0.29452*u_in",
+      "0.29452*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "sections": [
+     {
+      "sketch": "Taper L End"
+     },
+     {
+      "sketch": "Taper L Root"
+     }
+    ],
+    "operation": "new",
+    "name": "Taper Square L",
+    "body_name": "Square L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "1*u_in",
+    "height": "1.2567*u_in",
+    "base": [
+     "-3.425*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Taper Waste L",
+    "body_name": "Waste L"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Waste L",
+    "tools": [
+     "Square L"
+    ],
+    "operation": "cut",
+    "name": "Waste minus square L"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Axle",
+    "tools": [
+     "Waste L"
+    ],
+    "operation": "cut",
+    "name": "Taper Flats L"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "3.45*u_in",
+    "name": "Taper R End"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-0.24738*u_in",
+      "-0.24738*u_in"
+     ],
+     [
+      "0.24738*u_in",
+      "-0.24738*u_in"
+     ],
+     [
+      "0.24738*u_in",
+      "0.24738*u_in"
+     ],
+     [
+      "-0.24738*u_in",
+      "0.24738*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "2.1*u_in",
+    "name": "Taper R Root"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-0.29452*u_in",
+      "-0.29452*u_in"
+     ],
+     [
+      "0.29452*u_in",
+      "-0.29452*u_in"
+     ],
+     [
+      "0.29452*u_in",
+      "0.29452*u_in"
+     ],
+     [
+      "-0.29452*u_in",
+      "0.29452*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "sections": [
+     {
+      "sketch": "Taper R End"
+     },
+     {
+      "sketch": "Taper R Root"
+     }
+    ],
+    "operation": "new",
+    "name": "Taper Square R",
+    "body_name": "Square R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "1*u_in",
+    "height": "1.2567*u_in",
+    "base": [
+     "2.1683*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Taper Waste R",
+    "body_name": "Waste R"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Waste R",
+    "tools": [
+     "Square R"
+    ],
+    "operation": "cut",
+    "name": "Waste minus square R"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Axle",
+    "tools": [
+     "Waste R"
+    ],
+    "operation": "cut",
+    "name": "Taper Flats R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "6.8*u_mm",
+    "height": "0.8374*u_in",
+    "base": [
+     "-3.425*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Crank Bolt Hole L",
+    "targets": [
+     "Axle"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "6.8*u_mm",
+    "height": "0.8374*u_in",
+    "base": [
+     "2.5876*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Crank Bolt Hole R",
+    "targets": [
+     "Axle"
+    ]
+   }
+  }
+ ]
+}

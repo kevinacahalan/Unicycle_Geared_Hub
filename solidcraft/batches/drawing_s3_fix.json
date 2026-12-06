@@ -1,0 +1,209 @@
+{
+ "commands": [
+  {
+   "command": "selection.delete",
+   "params": {
+    "items": [
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "9j7g1jx26rqnx"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "39hr824rw5mmz"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "78x7vyfkn843k"
+     }
+    ]
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "0smqc7zgr8ejm",
+    "set": {
+     "override_text": "3\u00d7 {value} THRU (1/4-20 CLEARANCE), EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "89rranbn2f1ta",
+    "set": {
+     "override_text": "3\u00d7 {value} REAM THRU FOR 1/4 DOWEL PIN, EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.view.edit",
+   "params": {
+    "view": "crwef18jgmv50",
+    "set": {
+     "tangent_edges": "hide"
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "2z170bs7zqrf7",
+    "edge": {
+     "point": [
+      5.00126,
+      -22.5,
+      -38.97114
+     ],
+     "path": [
+      143,
+      238
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -60,
+     -120
+    ]
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "d98zaab2rgjjd",
+    "edge": {
+     "point": [
+      4.99999,
+      21.005876,
+      -4.105335
+     ],
+     "path": [
+      156,
+      241
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -20,
+     -72
+    ]
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "6x8v23caxhhak",
+    "edge": {
+     "point": [
+      5.00126,
+      -3.800712,
+      -10.442379
+     ],
+     "path": [
+      107,
+      256
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -20,
+     -75
+    ]
+   }
+  },
+  {
+   "command": "drawing.note.add",
+   "params": {
+    "anchor": {
+     "sheet": "3 Ring Gear, Planet, Sun Gear, Frame Tab"
+    },
+    "at": [
+     190,
+     62
+    ],
+    "content": "WELD ONTO THE SUN GEAR AND BEARING CAGE (ITEM 2, SHEET 2):\n\u00d80.8750 BORE ON ITS NOSE, FACE AGAINST THE \u00d81.0000 SHOULDER",
+    "cap_mm": 3.0,
+    "align": "centre"
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "683nrz5rczps0",
+    "set": {
+     "override_text": "6\u00d7 {value} THRU (8-32 CLEARANCE), EQ SP ON \u00d81.9378 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "dtbhc7sz836a2",
+    "kind": {
+     "silhouettes": {
+      "a": {
+       "face": {
+        "point": [
+         34.13,
+         8.595,
+         75.27
+        ],
+        "path": [
+         107,
+         259
+        ]
+       },
+       "side": "far"
+      },
+      "b": {
+       "face": {
+        "point": [
+         34.13,
+         -22.45,
+         -22.45
+        ],
+        "path": [
+         107,
+         259
+        ]
+       },
+       "side": "far"
+      },
+      "direction": "vertical"
+     }
+    },
+    "decimals": 4,
+    "line_through_mm": [
+     665,
+     200
+    ]
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "7sz4bdzmk2fcf",
+    "edge": {
+     "point": [
+      34.925,
+      -22.45064,
+      -22.45064
+     ],
+     "path": [
+      107,
+      259
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -80,
+     -155
+    ]
+   }
+  }
+ ]
+}

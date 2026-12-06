@@ -1,0 +1,624 @@
+{
+ "commands": [
+  {
+   "command": "timeline.edit",
+   "params": {
+    "feature": "Hub Dowel",
+    "set": {
+     "height": "1*u_in"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 183,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "\u00d81-1/2 4140 STEEL ROD \u00d7 7.0",
+     "sheet": "2"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 186,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "\u00d82-1/4 STEEL ROD \u00d7 1.6",
+     "sheet": "2"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 189,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "\u00d82-3/8 STEEL ROD \u00d7 1.0",
+     "sheet": "2"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 192,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "SAE 841 BRONZE TUBE 3/8 OD \u00d7 1/4 ID \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "BUSHING, 0.344 OD \u00d7 0.250 ID \u00d7 0.395"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 195,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "SAE 841 BRONZE TUBE 3/8 OD \u00d7 1/4 ID \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "BUSHING, 0.344 OD \u00d7 0.250 ID \u00d7 0.395"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 198,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "SAE 841 BRONZE TUBE 3/8 OD \u00d7 1/4 ID \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "BUSHING, 0.344 OD \u00d7 0.250 ID \u00d7 0.395"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 201,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "SAE 841 BRONZE TUBE 3/8 OD \u00d7 1/4 ID \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "BUSHING, 0.344 OD \u00d7 0.250 ID \u00d7 0.395"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 204,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "SAE 841 BRONZE TUBE 3/8 OD \u00d7 1/4 ID \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "BUSHING, 0.344 OD \u00d7 0.250 ID \u00d7 0.395"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 207,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 210,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 213,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 216,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 219,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 222,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 225,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 228,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 231,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 234,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 \u00d7 3",
+     "sheet": "2"
+    },
+    "description": "WASHER, THRUST, 0.450 OD \u00d7 0.250 ID \u00d7 0.030"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 237,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SI1-60: PLAIN RING, \u00d890 mm OD \u00d7 10 mm, NO HOLES",
+     "sheet": "3",
+     "modify": "DRILL 3\u00d7 \u00d80.2660 AND REAM 3\u00d7 \u00d80.2510 THRU ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 240,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-15: \u00d88 mm BORE, 30 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.3440"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 243,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-15: \u00d88 mm BORE, 30 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.3440"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 246,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-15: \u00d88 mm BORE, 30 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.3440"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 249,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-15: \u00d88 mm BORE, 30 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.3440"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 252,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-15: \u00d88 mm BORE, 30 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.3440"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 255,
+    "properties": {
+     "make_buy": "BUY + MODIFY",
+     "stock": "KHK / QTC SS1-30: \u00d810 mm BORE, 20 mm LONG WITH HUB",
+     "sheet": "3",
+     "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO \u00d80.8750, WELD TO ITEM 2"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 258,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "1/16 STEEL PLATE, 2-1/2 \u00d7 4-1/4",
+     "sheet": "3"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 261,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "\u00d84-1/4 6061-T6 ALUMINUM ROD \u00d7 1.1",
+     "sheet": "4"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 264,
+    "properties": {
+     "make_buy": "MACHINE",
+     "stock": "\u00d84-1/4 6061-T6 ALUMINUM ROD \u00d7 1.1",
+     "sheet": "4"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 267,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6203-2RS BALL BEARING 17\u00d740\u00d712, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 270,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6203-2RS BALL BEARING 17\u00d740\u00d712, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 273,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6203-2RS BALL BEARING 17\u00d740\u00d712, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 276,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6003-2RS BALL BEARING 17\u00d735\u00d710, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 279,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6003-2RS BALL BEARING 17\u00d735\u00d710, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 282,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "6908-2RS (61908) BALL BEARING 40\u00d762\u00d712, STAINLESS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 285,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4-20 \u00d7 1-3/4 SOCKET HEAD CAP SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 288,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4-20 \u00d7 1-3/4 SOCKET HEAD CAP SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 291,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4-20 \u00d7 1-3/4 SOCKET HEAD CAP SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 294,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 297,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 300,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 303,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 306,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 309,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "8-32 \u00d7 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 312,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 3/4 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 315,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 3/4 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 318,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 3/4 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 321,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 3/4 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 324,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 3/4 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 327,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 1 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    },
+    "part_number": "1/4 X 1 DOWEL",
+    "description": "DOWEL PIN, 1/4 X 1 (HUB DOWEL)"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 330,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 1 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    },
+    "part_number": "1/4 X 1 DOWEL",
+    "description": "DOWEL PIN, 1/4 X 1 (HUB DOWEL)"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 333,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "1/4 \u00d7 1 DOWEL PIN, HARDENED",
+     "sheet": "1"
+    },
+    "part_number": "1/4 X 1 DOWEL",
+    "description": "DOWEL PIN, 1/4 X 1 (HUB DOWEL)"
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 336,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "D1400-17 (DIN 471) EXTERNAL RETAINING RING, 17 MM",
+     "sheet": "1"
+    }
+   }
+  },
+  {
+   "command": "component.metadata.set",
+   "params": {
+    "component": 339,
+    "properties": {
+     "make_buy": "BUY",
+     "stock": "D1400-17 (DIN 471) EXTERNAL RETAINING RING, 17 MM",
+     "sheet": "1"
+    }
+   }
+  }
+ ]
+}

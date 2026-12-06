@@ -1,0 +1,690 @@
+[
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "2z170bs7zqrf7",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+5.00126,
+31.8198,
+-31.8198
+],
+"path": [
+143,
+238
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+285,
+325
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "2z170bs7zqrf7",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+5.00126,
+28.9996375008,
+0.1449993958
+],
+"path": [
+143,
+238
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+165,
+440
+],
+"override_text": "{value} MINOR"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "2z170bs7zqrf7",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+5.00126,
+3.3782,
+38.1
+],
+"path": [
+143,
+238
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+250,
+540
+],
+"override_text": "3\u00d7 {value} THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "2z170bs7zqrf7",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+5.00126,
+-36.18329,
+19.05004
+],
+"path": [
+143,
+238
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+80,
+535
+],
+"override_text": "3\u00d7 {value} REAM THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "2z170bs7zqrf7",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+5.00126,
+31.8198,
+-31.8198
+],
+"path": [
+143,
+238
+]
+},
+"b": {
+"centre": [
+5.00126,
+3.3782,
+38.1
+],
+"path": [
+143,
+238
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+282,
+458
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "crwef18jgmv50",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-4.99872,
+35,
+0
+],
+"path": [
+143,
+238
+]
+},
+"b": {
+"point": [
+5.00126,
+35,
+0
+],
+"path": [
+143,
+238
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+330,
+315
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "d98zaab2rgjjd",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+4.185920000000001,
+14.000082,
+0.0
+],
+"path": [
+156,
+241
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+545,
+505
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "98ckx6qrdpq16",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-5.81406,
+22.500082,
+5.5
+],
+"path": [
+156,
+241
+]
+},
+"b": {
+"point": [
+4.18592,
+22.500082,
+5.5
+],
+"path": [
+156,
+241
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+625,
+385
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "98ckx6qrdpq16",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+0,
+22.500082,
+4.3688
+],
+"path": [
+156,
+241
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+672,
+440
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6x8v23caxhhak",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+6.58622,
+0,
+16.0
+],
+"path": [
+107,
+256
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+80,
+232
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7qdmd5v5hj53g",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-3.41376,
+0,
+13.2
+],
+"path": [
+107,
+256
+]
+},
+"b": {
+"point": [
+6.58622,
+0,
+13.2
+],
+"path": [
+107,
+256
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+240,
+125
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7qdmd5v5hj53g",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+0,
+0,
+12.7
+],
+"path": [
+107,
+256
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+272,
+170
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+34.925,
+-12.983657566382892,
+-9.134564094630258
+],
+"path": [
+107,
+259
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+470,
+122
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+34.925,
+-10.18322959702924,
+-30.072650946901703
+],
+"path": [
+107,
+259
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+625,
+82
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+34.925,
+-0.20089573133701036,
+-22.37111306228002
+],
+"path": [
+107,
+259
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+465,
+72
+],
+"override_text": "6\u00d7 {value} THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+34.925,
+-12.983657566382892,
+-9.134564094630258
+],
+"path": [
+107,
+259
+]
+},
+"b": {
+"centre": [
+34.925,
+0.2008957313369981,
+22.371113062280013
+],
+"path": [
+107,
+259
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+484,
+180
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+34.925,
+-12.983657566382892,
+-9.134564094630258
+],
+"path": [
+107,
+259
+]
+},
+"b": {
+"point": [
+34.925,
+-6.35,
+76.2
+],
+"path": [
+107,
+259
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+462,
+230
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"faces": {
+"a": {
+"point": [
+34.116512991297256,
+9.525,
+31.066582636285293
+],
+"path": [
+107,
+259
+]
+},
+"b": {
+"point": [
+34.11651299129726,
+-9.525,
+72.24598700870273
+],
+"path": [
+107,
+259
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+560,
+322
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "7sz4bdzmk2fcf",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+34.92500000000001,
+8.595064032828807,
+75.27006402770576
+],
+"path": [
+107,
+259
+]
+},
+"diameter": false
+}
+},
+"decimals": 4,
+"text_to_mm": [
+610,
+330
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "dtbhc7sz836a2",
+"kind": {
+"faces": {
+"a": {
+"point": [
+33.3375,
+3.0433453416423806,
+36.021446394516715
+],
+"path": [
+107,
+259
+]
+},
+"b": {
+"point": [
+34.925,
+-0.1846966978502791,
+67.54634968253023
+],
+"path": [
+107,
+259
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+645,
+322
+]
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "3 Ring Gear, Planet, Sun Gear, Frame Tab"
+},
+"at": [
+200,
+290
+],
+"align": "centre",
+"content": "ITEM 6  RING GEAR  SI1-60 (QTC), MODIFIED\nMODULE 1, 60 T INTERNAL, 20\u00b0 PA, PITCH \u00d860 mm\n1 REQ'D  STEEL"
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "3 Ring Gear, Planet, Sun Gear, Frame Tab"
+},
+"at": [
+560,
+360
+],
+"align": "centre",
+"content": "ITEM 7  PLANET  SS1-15 (QTC), MODIFIED\nMODULE 1, 15 T, 20\u00b0 PA, PITCH \u00d815 mm\n5 REQ'D  STEEL"
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "3 Ring Gear, Planet, Sun Gear, Frame Tab"
+},
+"at": [
+190,
+88
+],
+"align": "centre",
+"content": "ITEM 8  SUN GEAR  SS1-30 (QTC), MODIFIED\nMODULE 1, 30 T, 20\u00b0 PA, PITCH \u00d830 mm\n1 REQ'D  STEEL"
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "3 Ring Gear, Planet, Sun Gear, Frame Tab"
+},
+"at": [
+560,
+40
+],
+"align": "centre",
+"content": "ITEM 9  FRAME TAB CONNECTOR  D1000-3-4\n1/16 PLATE  1 REQ'D  STEEL"
+}
+}
+]

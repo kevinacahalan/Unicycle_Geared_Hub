@@ -1,0 +1,257 @@
+{
+ "commands": [
+  {
+   "command": "drawing.view.edit",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "set": {
+     "hide": [
+      [
+       143,
+       265
+      ],
+      [
+       143,
+       283
+      ],
+      [
+       107,
+       187
+      ],
+      [
+       107,
+       259
+      ],
+      [
+       107,
+       271
+      ],
+      [
+       107,
+       277
+      ],
+      [
+       107,
+       280
+      ],
+      [
+       122,
+       190
+      ],
+      [
+       122,
+       340
+      ],
+      [
+       122,
+       352
+      ],
+      [
+       143,
+       286
+      ],
+      [
+       143,
+       289
+      ],
+      [
+       143,
+       292
+      ],
+      [
+       107,
+       295
+      ],
+      [
+       107,
+       298
+      ],
+      [
+       107,
+       301
+      ],
+      [
+       107,
+       304
+      ],
+      [
+       107,
+       307
+      ],
+      [
+       107,
+       310
+      ],
+      [
+       122,
+       223
+      ],
+      [
+       122,
+       226
+      ],
+      [
+       122,
+       229
+      ],
+      [
+       122,
+       232
+      ],
+      [
+       122,
+       235
+      ]
+     ],
+     "line_group": "0.35",
+     "place": {
+      "at": [
+       535,
+       117
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "at_edge": "picked",
+    "at": [
+     113,
+     84
+    ],
+    "edge": {
+     "point": [
+      5.00126,
+      8.990201349991603,
+      6.531763616100107
+     ],
+     "path": [
+      107,
+      256
+     ]
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "at_edge": "picked",
+    "at": [
+     117,
+     23
+    ],
+    "edge": {
+     "point": [
+      5.00126,
+      44.316260252851585,
+      7.814152366675874
+     ],
+     "path": [
+      143,
+      238
+     ]
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "at_edge": "picked",
+    "at": [
+     -123,
+     3
+    ],
+    "edge": {
+     "point": [
+      4.99999,
+      -23.890492527486614,
+      -6.9084371600227925
+     ],
+     "path": [
+      168,
+      250
+     ]
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "at_edge": "picked",
+    "at": [
+     -123,
+     -35
+    ],
+    "edge": {
+     "point": [
+      5.015229999999999,
+      -22.308211495125796,
+      -14.719385778741824
+     ],
+     "path": [
+      168,
+      202
+     ]
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "16z6rqteg6bcs",
+    "at_edge": "picked",
+    "at": [
+     -115,
+     -67
+    ],
+    "edge": {
+     "point": [
+      8.17372,
+      -20.803690114053868,
+      -15.046273361995215
+     ],
+     "path": [
+      122,
+      322
+     ]
+    }
+   }
+  },
+  {
+   "command": "drawing.note.add",
+   "params": {
+    "anchor": {
+     "sheet": "1 Assembly"
+    },
+    "at": [
+     382,
+     207
+    ],
+    "cap_mm": 5,
+    "align": "left",
+    "content": "GEARS IN MESH"
+   }
+  },
+  {
+   "command": "drawing.note.add",
+   "params": {
+    "anchor": {
+     "sheet": "1 Assembly"
+    },
+    "at": [
+     382,
+     197
+    ],
+    "cap_mm": 2.5,
+    "align": "left",
+    "content": "RIGHT HUB HALF (11), CAGES (2, 3) AND\nPARTS OUTBOARD OF THEM REMOVED"
+   }
+  }
+ ]
+}

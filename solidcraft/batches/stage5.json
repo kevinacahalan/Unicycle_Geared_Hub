@@ -1,0 +1,135 @@
+{
+ "commands": [
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Left Hub Half",
+     "Right Hub Half"
+    ],
+    "color": "#d4d8dc",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Axle",
+     "Planet Cage",
+     "Sun Cage",
+     "Frame Tab"
+    ],
+    "color": "#9aa1a8",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Ring Gear",
+     "Sun Gear",
+     "Planet",
+     "Planet (2)",
+     "Planet (3)",
+     "Planet (4)",
+     "Planet (5)"
+    ],
+    "color": "#7d8590",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Frame Bearing L 6203",
+     "Frame Bearing R 6203",
+     "Hub Bearing L 6203",
+     "Hub Bearing R 6908",
+     "Sun Bearing 6003 A",
+     "Sun Bearing 6003 B"
+    ],
+    "color": "#4a4f57",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Planet Bushing",
+     "Planet Bushing (2)",
+     "Planet Bushing (3)",
+     "Planet Bushing (4)",
+     "Planet Bushing (5)",
+     "Planet Washer L",
+     "Planet Washer L (2)",
+     "Planet Washer L (3)",
+     "Planet Washer L (4)",
+     "Planet Washer L (5)",
+     "Planet Washer R",
+     "Planet Washer R (2)",
+     "Planet Washer R (3)",
+     "Planet Washer R (4)",
+     "Planet Washer R (5)"
+    ],
+    "color": "#b8935a",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Planet Pin",
+     "Planet Pin (2)",
+     "Planet Pin (3)",
+     "Planet Pin (4)",
+     "Planet Pin (5)",
+     "Cap Screw 1/4-20",
+     "Cap Screw 1/4-20 (2)",
+     "Cap Screw 1/4-20 (3)",
+     "Button Screw 8-32",
+     "Button Screw 8-32 (2)",
+     "Button Screw 8-32 (3)",
+     "Button Screw 8-32 (4)",
+     "Button Screw 8-32 (5)",
+     "Button Screw 8-32 (6)",
+     "Hub Dowel",
+     "Hub Dowel (2)",
+     "Hub Dowel (3)",
+     "Snap Ring L",
+     "Snap Ring R"
+    ],
+    "color": "#34363b",
+    "pbr": {
+     "metallic": 0.25,
+     "roughness": 0.45,
+     "dielectric_ior": 1.5
+    }
+   }
+  }
+ ]
+}

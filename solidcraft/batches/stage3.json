@@ -1,0 +1,512 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "32*u_mm",
+    "height": "0.3937*u_in",
+    "base": [
+     "-0.1344*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Sun Gear Blank",
+    "body_name": "Sun Gear"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "1*u_in",
+    "height": "0.4937*u_in",
+    "base": [
+     "-0.1844*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Sun Gear Bore",
+    "targets": [
+     "Sun Gear"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "-0.1444*u_in",
+    "name": "Sun Tooth Space Sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "13.75*m_g",
+      "0*m_g"
+     ],
+     [
+      "13.74036*m_g",
+      "0.51489*m_g"
+     ],
+     [
+      "14.0855*m_g",
+      "0.52783*m_g"
+     ],
+     [
+      "14.33456*m_g",
+      "0.56897*m_g"
+     ],
+     [
+      "14.58239*m_g",
+      "0.63726*m_g"
+     ],
+     [
+      "14.8291*m_g",
+      "0.7241*m_g"
+     ],
+     [
+      "15.07459*m_g",
+      "0.82655*m_g"
+     ],
+     [
+      "15.3187*m_g",
+      "0.94301*m_g"
+     ],
+     [
+      "15.56125*m_g",
+      "1.07243*m_g"
+     ],
+     [
+      "15.80205*m_g",
+      "1.21407*m_g"
+     ],
+     [
+      "16.0409*m_g",
+      "1.36737*m_g"
+     ],
+     [
+      "16.27761*m_g",
+      "1.53191*m_g"
+     ],
+     [
+      "16.51197*m_g",
+      "1.70731*m_g"
+     ],
+     [
+      "16.6*m_g",
+      "0*m_g"
+     ],
+     [
+      "16.51197*m_g",
+      "-1.70731*m_g"
+     ],
+     [
+      "16.27761*m_g",
+      "-1.53191*m_g"
+     ],
+     [
+      "16.0409*m_g",
+      "-1.36737*m_g"
+     ],
+     [
+      "15.80205*m_g",
+      "-1.21407*m_g"
+     ],
+     [
+      "15.56125*m_g",
+      "-1.07243*m_g"
+     ],
+     [
+      "15.3187*m_g",
+      "-0.94301*m_g"
+     ],
+     [
+      "15.07459*m_g",
+      "-0.82655*m_g"
+     ],
+     [
+      "14.8291*m_g",
+      "-0.7241*m_g"
+     ],
+     [
+      "14.58239*m_g",
+      "-0.63726*m_g"
+     ],
+     [
+      "14.33456*m_g",
+      "-0.56897*m_g"
+     ],
+     [
+      "14.0855*m_g",
+      "-0.52783*m_g"
+     ],
+     [
+      "13.74036*m_g",
+      "-0.51489*m_g"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Sun Tooth Space Sketch",
+    "distance": "10.6*u_mm",
+    "operation": "cut",
+    "targets": [
+     "Sun Gear"
+    ],
+    "name": "Sun Tooth Space"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Sun Tooth Space"
+    ],
+    "axis": "X",
+    "count": 30,
+    "name": "Sun Tooth Space x30"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "17*u_mm",
+    "height": "0.3937*u_in",
+    "base": [
+     "-0.2289*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Planet Blank",
+    "body_name": "Planet"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.344*u_in",
+    "height": "0.4937*u_in",
+    "base": [
+     "-0.2789*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Planet Bore",
+    "targets": [
+     "Planet"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "-0.2389*u_in",
+    "name": "Planet Tooth Space Sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "28.75*m_g",
+      "0*m_g"
+     ],
+     [
+      "28.72481*m_g",
+      "0.56059*m_g"
+     ],
+     [
+      "29.51929*m_g",
+      "0.63214*m_g"
+     ],
+     [
+      "29.7206*m_g",
+      "0.68395*m_g"
+     ],
+     [
+      "29.91883*m_g",
+      "0.76485*m_g"
+     ],
+     [
+      "30.11429*m_g",
+      "0.86607*m_g"
+     ],
+     [
+      "30.30676*m_g",
+      "0.98473*m_g"
+     ],
+     [
+      "30.4959*m_g",
+      "1.11923*m_g"
+     ],
+     [
+      "30.68132*m_g",
+      "1.26855*m_g"
+     ],
+     [
+      "30.8626*m_g",
+      "1.43193*m_g"
+     ],
+     [
+      "31.03931*m_g",
+      "1.60881*m_g"
+     ],
+     [
+      "31.211*m_g",
+      "1.79871*m_g"
+     ],
+     [
+      "31.37723*m_g",
+      "2.0012*m_g"
+     ],
+     [
+      "31.6*m_g",
+      "0*m_g"
+     ],
+     [
+      "31.37723*m_g",
+      "-2.0012*m_g"
+     ],
+     [
+      "31.211*m_g",
+      "-1.79871*m_g"
+     ],
+     [
+      "31.03931*m_g",
+      "-1.60881*m_g"
+     ],
+     [
+      "30.8626*m_g",
+      "-1.43193*m_g"
+     ],
+     [
+      "30.68132*m_g",
+      "-1.26855*m_g"
+     ],
+     [
+      "30.4959*m_g",
+      "-1.11923*m_g"
+     ],
+     [
+      "30.30676*m_g",
+      "-0.98473*m_g"
+     ],
+     [
+      "30.11429*m_g",
+      "-0.86607*m_g"
+     ],
+     [
+      "29.91883*m_g",
+      "-0.76485*m_g"
+     ],
+     [
+      "29.7206*m_g",
+      "-0.68395*m_g"
+     ],
+     [
+      "29.51929*m_g",
+      "-0.63214*m_g"
+     ],
+     [
+      "28.72481*m_g",
+      "-0.56059*m_g"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Planet Tooth Space Sketch",
+    "distance": "10.6*u_mm",
+    "operation": "cut",
+    "targets": [
+     "Planet"
+    ],
+    "name": "Planet Tooth Space"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Planet Tooth Space"
+    ],
+    "axis": {
+     "origin": [
+      "-0.2289*u_in",
+      "22.5*m_g",
+      "0*m_g"
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "count": 15,
+    "name": "Planet Tooth Space x15"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "-0.2068*u_in",
+    "name": "Ring Tooth Space Sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "28.37851*m_g",
+      "2.6287*m_g"
+     ],
+     [
+      "28.65683*m_g",
+      "2.60509*m_g"
+     ],
+     [
+      "28.93632*m_g",
+      "2.56742*m_g"
+     ],
+     [
+      "29.2167*m_g",
+      "2.51795*m_g"
+     ],
+     [
+      "29.49777*m_g",
+      "2.45799*m_g"
+     ],
+     [
+      "29.77937*m_g",
+      "2.38841*m_g"
+     ],
+     [
+      "30.06139*m_g",
+      "2.30982*m_g"
+     ],
+     [
+      "30.3437*m_g",
+      "2.22271*m_g"
+     ],
+     [
+      "30.6262*m_g",
+      "2.12744*m_g"
+     ],
+     [
+      "30.90878*m_g",
+      "2.02432*m_g"
+     ],
+     [
+      "31.19136*m_g",
+      "1.91359*m_g"
+     ],
+     [
+      "31.20717*m_g",
+      "1.6355*m_g"
+     ],
+     [
+      "31.22051*m_g",
+      "1.35727*m_g"
+     ],
+     [
+      "30.95106*m_g",
+      "1.21762*m_g"
+     ],
+     [
+      "30.6808*m_g",
+      "1.08552*m_g"
+     ],
+     [
+      "30.40981*m_g",
+      "0.96125*m_g"
+     ],
+     [
+      "30.13815*m_g",
+      "0.8451*m_g"
+     ],
+     [
+      "29.8659*m_g",
+      "0.73747*m_g"
+     ],
+     [
+      "29.59311*m_g",
+      "0.63883*m_g"
+     ],
+     [
+      "29.31985*m_g",
+      "0.54982*m_g"
+     ],
+     [
+      "29.04618*m_g",
+      "0.47131*m_g"
+     ],
+     [
+      "28.77215*m_g",
+      "0.40463*m_g"
+     ],
+     [
+      "28.49783*m_g",
+      "0.35206*m_g"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Ring Tooth Space Sketch",
+    "distance": "10.6*u_mm",
+    "operation": "cut",
+    "targets": [
+     "Ring Gear"
+    ],
+    "name": "Ring Tooth Space"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Ring Tooth Space"
+    ],
+    "axis": "X",
+    "count": 60,
+    "name": "Ring Tooth Space x60"
+   }
+  }
+ ]
+}

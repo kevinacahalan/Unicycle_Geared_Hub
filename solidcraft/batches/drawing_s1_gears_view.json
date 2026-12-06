@@ -1,0 +1,44 @@
+{
+ "commands": [
+  {
+   "command": "drawing.view.edit",
+   "params": {
+    "view": "9bvee8bhwfkfr",
+    "set": {
+     "place": {
+      "at": [
+       220,
+       393
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.view.edit",
+   "params": {
+    "view": "bffd97gms4q8h",
+    "set": {
+     "place": {
+      "at": [
+       535,
+       393
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.view.copy_to_sheet",
+   "params": {
+    "view": "bffd97gms4q8h",
+    "sheet": "1 Assembly",
+    "position_mm": [
+     535,
+     160
+    ],
+    "with_linked": false
+   }
+  }
+ ]
+}

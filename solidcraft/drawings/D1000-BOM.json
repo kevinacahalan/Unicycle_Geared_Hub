@@ -1,0 +1,479 @@
+{
+  "rows": [
+    {
+      "bom_type": "normal",
+      "components": [
+        183
+      ],
+      "count": 1,
+      "definition": "Axle",
+      "description": "AXLE",
+      "finish": "",
+      "item": 1,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "D1000-2-1",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "2",
+        "stock": "Ø1-1/2 4140 STEEL ROD × 7.0"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        186
+      ],
+      "count": 1,
+      "definition": "Sun Cage",
+      "description": "SUN GEAR AND BEARING CAGE",
+      "finish": "",
+      "item": 2,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "D1000-2-2",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "2",
+        "stock": "Ø2-1/4 STEEL ROD × 1.6"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        189
+      ],
+      "count": 1,
+      "definition": "Planet Cage",
+      "description": "PLANET CAGE",
+      "finish": "",
+      "item": 3,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "D1000-2-3",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "2",
+        "stock": "Ø2-3/8 STEEL ROD × 1.0"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        192,
+        195,
+        198,
+        201,
+        204
+      ],
+      "count": 5,
+      "definition": "Planet Bushing; Planet Bushing (2); Planet Bushing (3); Planet Bushing (4); Planet Bushing (5)",
+      "description": "BUSHING, 0.344 OD × 0.250 ID × 0.395",
+      "finish": "",
+      "item": 4,
+      "locked": true,
+      "material": "BRONZE",
+      "part_number": "D1000-2-4",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "2",
+        "stock": "SAE 841 BRONZE TUBE 3/8 OD × 1/4 ID × 3"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        207,
+        210,
+        213,
+        216,
+        219,
+        222,
+        225,
+        228,
+        231,
+        234
+      ],
+      "count": 10,
+      "definition": "Planet Washer L; Planet Washer L (2); Planet Washer L (3); Planet Washer L (4); Planet Washer L (5); Planet Washer R; Planet Washer R (2); Planet Washer R (3); Planet Washer R (4); Planet Washer R (5)",
+      "description": "WASHER, THRUST, 0.450 OD × 0.250 ID × 0.030",
+      "finish": "",
+      "item": 5,
+      "locked": true,
+      "material": "BRONZE",
+      "part_number": "D1000-2-5",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "2",
+        "stock": "0.030 PHOSPHOR BRONZE SHEET, 2 × 3"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        237
+      ],
+      "count": 1,
+      "definition": "Ring Gear",
+      "description": "GEAR, INTERNAL, QTC 60T, MODIFIED",
+      "finish": "",
+      "item": 6,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "SI1-60",
+      "properties": {
+        "make_buy": "BUY + MODIFY",
+        "modify": "DRILL 3× Ø0.2660 AND REAM 3× Ø0.2510 THRU ON Ø3.0000 BC",
+        "sheet": "3",
+        "stock": "KHK / QTC SI1-60: PLAIN RING, Ø90 mm OD × 10 mm, NO HOLES"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        240,
+        243,
+        246,
+        249,
+        252
+      ],
+      "count": 5,
+      "definition": "Planet; Planet (2); Planet (3); Planet (4); Planet (5)",
+      "description": "GEAR, SPUR, QTC 15T, MODIFIED",
+      "finish": "",
+      "item": 7,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "SS1-15",
+      "properties": {
+        "make_buy": "BUY + MODIFY",
+        "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO Ø0.3440",
+        "sheet": "3",
+        "stock": "KHK / QTC SS1-15: Ø8 mm BORE, 30 mm LONG WITH HUB"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        255
+      ],
+      "count": 1,
+      "definition": "Sun Gear",
+      "description": "GEAR, SPUR, QTC 30T, MODIFIED",
+      "finish": "",
+      "item": 8,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "SS1-30",
+      "properties": {
+        "make_buy": "BUY + MODIFY",
+        "modify": "CUT OFF HUB TO 0.3937 LONG, BORE OUT TO Ø0.8750, WELD TO ITEM 2",
+        "sheet": "3",
+        "stock": "KHK / QTC SS1-30: Ø10 mm BORE, 20 mm LONG WITH HUB"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        258
+      ],
+      "count": 1,
+      "definition": "Frame Tab",
+      "description": "FRAME TAB CONNECTOR",
+      "finish": "",
+      "item": 9,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "D1000-3-4",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "3",
+        "stock": "1/16 STEEL PLATE, 2-1/2 × 4-1/4"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        261
+      ],
+      "count": 1,
+      "definition": "Left Hub Half",
+      "description": "LEFT HUB HALF",
+      "finish": "",
+      "item": 10,
+      "locked": true,
+      "material": "ALUMINUM",
+      "part_number": "D1000-4-1",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "4",
+        "stock": "Ø4-1/4 6061-T6 ALUMINUM ROD × 1.1"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "normal",
+      "components": [
+        264
+      ],
+      "count": 1,
+      "definition": "Right Hub Half",
+      "description": "RIGHT HUB HALF",
+      "finish": "",
+      "item": 11,
+      "locked": true,
+      "material": "ALUMINUM",
+      "part_number": "D1000-4-2",
+      "properties": {
+        "make_buy": "MACHINE",
+        "sheet": "4",
+        "stock": "Ø4-1/4 6061-T6 ALUMINUM ROD × 1.1"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        267,
+        270,
+        273
+      ],
+      "count": 3,
+      "definition": "Frame Bearing L 6203; Frame Bearing R 6203; Hub Bearing L 6203",
+      "description": "BEARING, BALL, 17 X 40 X 12, SST",
+      "finish": "",
+      "item": 12,
+      "locked": true,
+      "material": "SST",
+      "part_number": "6203",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "6203-2RS BALL BEARING 17×40×12, STAINLESS"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        276,
+        279
+      ],
+      "count": 2,
+      "definition": "Sun Bearing 6003 A; Sun Bearing 6003 B",
+      "description": "BEARING, BALL, 17 X 35 X 10, SST",
+      "finish": "",
+      "item": 13,
+      "locked": true,
+      "material": "SST",
+      "part_number": "6003",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "6003-2RS BALL BEARING 17×35×10, STAINLESS"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        282
+      ],
+      "count": 1,
+      "definition": "Hub Bearing R 6908",
+      "description": "BEARING, BALL, 40 X 62 X 12, SST",
+      "finish": "",
+      "item": 14,
+      "locked": true,
+      "material": "SST",
+      "part_number": "6908",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "6908-2RS (61908) BALL BEARING 40×62×12, STAINLESS"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        285,
+        288,
+        291
+      ],
+      "count": 3,
+      "definition": "Cap Screw 1/4-20; Cap Screw 1/4-20 (2); Cap Screw 1/4-20 (3)",
+      "description": "SCREW, SOC HD CAP, 1/4-20 X 1 3/4",
+      "finish": "",
+      "item": 15,
+      "locked": true,
+      "material": "SS",
+      "part_number": "1/4-20 X 1-3/4 SHCS",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "1/4-20 × 1-3/4 SOCKET HEAD CAP SCREW, 18-8 SS"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        294,
+        297,
+        300,
+        303,
+        306,
+        309
+      ],
+      "count": 6,
+      "definition": "Button Screw 8-32; Button Screw 8-32 (2); Button Screw 8-32 (3); Button Screw 8-32 (4); Button Screw 8-32 (5); Button Screw 8-32 (6)",
+      "description": "SCREW, BUTTON HD, 8-32 X 1/4",
+      "finish": "",
+      "item": 16,
+      "locked": true,
+      "material": "SS",
+      "part_number": "8-32 X 1/4 BHCS",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "8-32 × 1/4 BUTTON HEAD SOCKET SCREW, 18-8 SS"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        312,
+        315,
+        318,
+        321,
+        324
+      ],
+      "count": 5,
+      "definition": "Planet Pin; Planet Pin (2); Planet Pin (3); Planet Pin (4); Planet Pin (5)",
+      "description": "DOWEL PIN, 1/4 X 3/4 (PLANET PIN)",
+      "finish": "",
+      "item": 17,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "1/4 X 3/4 DOWEL",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "1/4 × 3/4 DOWEL PIN, HARDENED"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        327,
+        330,
+        333
+      ],
+      "count": 3,
+      "definition": "Hub Dowel; Hub Dowel (2); Hub Dowel (3)",
+      "description": "DOWEL PIN, 1/4 X 1 (HUB DOWEL)",
+      "finish": "",
+      "item": 18,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "1/4 X 1 DOWEL",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "1/4 × 1 DOWEL PIN, HARDENED"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    },
+    {
+      "bom_type": "purchased",
+      "components": [
+        336,
+        339
+      ],
+      "count": 4,
+      "definition": "Snap Ring L; Snap Ring R",
+      "description": "SNAP RING, EXTERNAL, 17 MM SHAFT",
+      "finish": "",
+      "item": 19,
+      "locked": true,
+      "material": "STEEL",
+      "part_number": "D1400-17",
+      "properties": {
+        "make_buy": "BUY",
+        "sheet": "1",
+        "stock": "D1400-17 (DIN 471) EXTERNAL RETAINING RING, 17 MM"
+      },
+      "revision": "",
+      "static": [
+        "material"
+      ]
+    }
+  ],
+  "total_occurrences": 55
+}

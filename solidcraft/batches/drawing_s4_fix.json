@@ -1,0 +1,321 @@
+{
+ "commands": [
+  {
+   "command": "selection.delete",
+   "params": {
+    "items": [
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "ebzf5em4fwyb5"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "fe4f8524e0whd"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "8vdkkvq45bjaq"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "dq9b97d127j98"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "8nqf83q93z6zh"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "eyt2sypf30gxx"
+     },
+     {
+      "type": "drawing",
+      "drawing": "5gpw19fv3qxeh",
+      "object": "b796dbakwb75m"
+     }
+    ]
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "38p4snm7m228k",
+    "set": {
+     "override_text": "3\u00d7 1/4-20 UNC-2B THRU ({value} TAP DRILL), EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "60fx8yse563yv",
+    "set": {
+     "override_text": "3\u00d7 {value} REAM \u00d7 0.35 DP FOR 1/4 DOWEL PIN,\n\u00d80.1250 PILOT THRU, EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "ebyt8sa0203bm",
+    "decimals": 4,
+    "text_to_mm": [
+     250,
+     312
+    ],
+    "override_text": "18\u00d7 #41 ({value}) THRU, CSK BOTH SIDES,\nEQ SP ON \u00d83.7933 BC",
+    "kind": {
+     "radial": {
+      "edge": {
+       "point": [
+        -25.7048,
+        49.0371,
+        0.8621
+       ],
+       "path": [
+        143,
+        262
+       ]
+      },
+      "diameter": true
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "6m2se6majtyfq",
+    "decimals": 4,
+    "line_through_mm": [
+     335,
+     265
+    ],
+    "kind": {
+     "faces": {
+      "a": {
+       "point": [
+        -28.575,
+        20.0352,
+        17.16143
+       ],
+       "path": [
+        143,
+        262
+       ]
+      },
+      "b": {
+       "point": [
+        -14.9987,
+        2.44689,
+        25.40754
+       ],
+       "path": [
+        143,
+        262
+       ]
+      },
+      "direction": "horizontal"
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.note.edit",
+   "params": {
+    "note": "2090w66dyf3dy",
+    "set": {
+     "at": [
+      160,
+      205
+     ],
+     "content": "LEFT HUB HALF  D1000-4-1\n1 REQ'D   MAT'L ALUMINUM   SCALE 2:1\nDOWEL HOLES MIDWAY BETWEEN TAPPED HOLES (60\u00b0 FROM EACH)\nSPOKE HOLES ON 20\u00b0, ONE 90\u00b0 FROM EACH TAPPED HOLE"
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "ebyt8sa0203bm",
+    "edge": {
+     "point": [
+      -4.99872,
+      -15.39098,
+      -42.28618
+     ],
+     "path": [
+      143,
+      262
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -115,
+     -183
+    ]
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "6b40p95s66r3t",
+    "set": {
+     "override_text": "3\u00d7 1/4-20 UNC-2B THRU ({value} TAP DRILL), JACK SCREWS, EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "9prs0zn3ze9a3",
+    "set": {
+     "override_text": "3\u00d7 {value} THRU (1/4-20 CLEARANCE), EQ SP ON \u00d83.0000 BC"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.edit",
+   "params": {
+    "dimension": "dacnxwzq385kq",
+    "set": {
+     "override_text": "3\u00d7 {value} C'BORE FOR 1/4-20 SHCS"
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "avgb3rsatjq0h",
+    "decimals": 4,
+    "text_to_mm": [
+     430,
+     532
+    ],
+    "override_text": "18\u00d7 #41 ({value}) THRU, CSK BOTH SIDES,\nEQ SP ON \u00d83.7933 BC",
+    "kind": {
+     "radial": {
+      "edge": {
+       "point": [
+        28.2702,
+        0.8621,
+        49.0371
+       ],
+       "path": [
+        143,
+        265
+       ]
+      },
+      "diameter": true
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "avgb3rsatjq0h",
+    "decimals": 4,
+    "text_to_mm": [
+     640,
+     540
+    ],
+    "override_text": "3\u00d7 {value} PILOT THRU, EQ SP ON \u00d83.0000 BC;\n\u00d80.2510 \u00d7 0.35 DP FROM THE MATING FACE FOR 1/4 DOWEL PIN",
+    "kind": {
+     "radial": {
+      "edge": {
+       "point": [
+        28.575,
+        34.1181,
+        20.1725
+       ],
+       "path": [
+        143,
+        265
+       ]
+      },
+      "diameter": true
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.dimension.add",
+   "params": {
+    "view": "4w3gwpsk80wds",
+    "decimals": 4,
+    "line_through_mm": [
+     760,
+     242
+    ],
+    "kind": {
+     "faces": {
+      "a": {
+       "point": [
+        10.795,
+        26.41795,
+        -13.66758
+       ],
+       "path": [
+        143,
+        265
+       ]
+      },
+      "b": {
+       "point": [
+        28.575,
+        -2.43539,
+        -36.37472
+       ],
+       "path": [
+        143,
+        265
+       ]
+      },
+      "direction": "horizontal"
+     }
+    }
+   }
+  },
+  {
+   "command": "drawing.note.edit",
+   "params": {
+    "note": "2h0edrck3a488",
+    "set": {
+     "at": [
+      560,
+      205
+     ],
+     "content": "RIGHT HUB HALF  D1000-4-2\n1 REQ'D   MAT'L ALUMINUM   SCALE 2:1\nDOWEL HOLES MIDWAY BETWEEN C'BORES\nJACK SCREW HOLES 30\u00b0 FROM THE NEAREST C'BORE\nONE SPOKE HOLE ON EACH C'BORE AXIS"
+    }
+   }
+  },
+  {
+   "command": "drawing.balloon.add",
+   "params": {
+    "view": "avgb3rsatjq0h",
+    "edge": {
+     "point": [
+      28.575,
+      -10.60272,
+      -29.13081
+     ],
+     "path": [
+      143,
+      265
+     ]
+    },
+    "at_edge": "picked",
+    "at": [
+     -105,
+     -183
+    ]
+   }
+  }
+ ]
+}

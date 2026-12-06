@@ -1,0 +1,1129 @@
+{
+ "commands": [
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Planet Cage Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-0.53*u_in",
+      "0.65665*u_in"
+     ],
+     [
+      "-0.53*u_in",
+      "1.115*u_in"
+     ],
+     [
+      "0.2918*u_in",
+      "1.115*u_in"
+     ],
+     [
+      "0.2918*u_in",
+      "0.65665*u_in"
+     ],
+     [
+      "0.1988*u_in",
+      "0.65665*u_in"
+     ],
+     [
+      "0.1988*u_in",
+      "0.68665*u_in"
+     ],
+     [
+      "-0.5*u_in",
+      "0.68665*u_in"
+     ],
+     [
+      "-0.5*u_in",
+      "0.65665*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Planet Cage Profile",
+    "axis": "x",
+    "name": "Planet Cage",
+    "body_name": "Planet Cage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.8*u_in",
+    "height": "0.4577*u_in",
+    "base": [
+     "-0.2589*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Cage Planet Windows",
+    "targets": [
+     "Planet Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Cage Planet Windows"
+    ],
+    "axis": "X",
+    "count": 5,
+    "name": "Cage Planet Windows x5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.2495*u_in",
+    "height": "0.93*u_in",
+    "base": [
+     "-0.58*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Cage Pin Holes",
+    "targets": [
+     "Planet Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Cage Pin Holes"
+    ],
+    "axis": "X",
+    "count": 5,
+    "name": "Cage Pin Holes x5"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Sun Cage Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "1.3125*u_in",
+      "0.689*u_in"
+     ],
+     [
+      "1.3125*u_in",
+      "1.0874*u_in"
+     ],
+     [
+      "1.1066*u_in",
+      "1.0874*u_in"
+     ],
+     [
+      "1.1066*u_in",
+      "0.8504*u_in"
+     ],
+     [
+      "1.05*u_in",
+      "0.8504*u_in"
+     ],
+     [
+      "1.05*u_in",
+      "0.7874*u_in"
+     ],
+     [
+      "0.375*u_in",
+      "0.7874*u_in"
+     ],
+     [
+      "0.375*u_in",
+      "0.5*u_in"
+     ],
+     [
+      "-0.1344*u_in",
+      "0.5*u_in"
+     ],
+     [
+      "-0.1344*u_in",
+      "0.4375*u_in"
+     ],
+     [
+      "0.4626*u_in",
+      "0.4375*u_in"
+     ],
+     [
+      "0.4626*u_in",
+      "0.375*u_in"
+     ],
+     [
+      "0.5251*u_in",
+      "0.375*u_in"
+     ],
+     [
+      "0.5251*u_in",
+      "0.689*u_in"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Sun Cage Profile",
+    "axis": "x",
+    "name": "Sun Cage",
+    "body_name": "Sun Cage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.136*u_in",
+    "height": "0.4*u_in",
+    "base": [
+     "1.0125*u_in",
+     "0.83909*u_in",
+     "0.48445*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Sun Cage 8-32 Taps",
+    "targets": [
+     "Sun Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Sun Cage 8-32 Taps"
+    ],
+    "axis": "X",
+    "count": 6,
+    "name": "Sun Cage 8-32 Taps x6"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Frame Bearing L 6203 Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-53.9862*u_mm",
+      "8.5*u_mm"
+     ],
+     [
+      "-53.9862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-53.3862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-53.3862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-53.9862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-53.9862*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "-41.9862*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "-41.9862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-42.5862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-42.5862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-41.9862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-41.9862*u_mm",
+      "8.5*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Frame Bearing L 6203 Profile",
+    "axis": "x",
+    "name": "Frame Bearing L 6203",
+    "body_name": "Frame Bearing L 6203"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Frame Bearing R 6203 Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "41.9862*u_mm",
+      "8.5*u_mm"
+     ],
+     [
+      "41.9862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "42.5862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "42.5862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "41.9862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "41.9862*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "53.9862*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "53.9862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "53.3862*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "53.3862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "53.9862*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "53.9862*u_mm",
+      "8.5*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Frame Bearing R 6203 Profile",
+    "axis": "x",
+    "name": "Frame Bearing R 6203",
+    "body_name": "Frame Bearing R 6203"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Hub Bearing L 6203 Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-26.9875*u_mm",
+      "8.5*u_mm"
+     ],
+     [
+      "-26.9875*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-26.3875*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-26.3875*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-26.9875*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-26.9875*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "-14.9875*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "-14.9875*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-15.5875*u_mm",
+      "16.32*u_mm"
+     ],
+     [
+      "-15.5875*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-14.9875*u_mm",
+      "12.18*u_mm"
+     ],
+     [
+      "-14.9875*u_mm",
+      "8.5*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Hub Bearing L 6203 Profile",
+    "axis": "x",
+    "name": "Hub Bearing L 6203",
+    "body_name": "Hub Bearing L 6203"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Hub Bearing R 6908 Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "14.67*u_mm",
+      "20*u_mm"
+     ],
+     [
+      "14.67*u_mm",
+      "23.52*u_mm"
+     ],
+     [
+      "15.27*u_mm",
+      "23.52*u_mm"
+     ],
+     [
+      "15.27*u_mm",
+      "27.48*u_mm"
+     ],
+     [
+      "14.67*u_mm",
+      "27.48*u_mm"
+     ],
+     [
+      "14.67*u_mm",
+      "31*u_mm"
+     ],
+     [
+      "26.67*u_mm",
+      "31*u_mm"
+     ],
+     [
+      "26.67*u_mm",
+      "27.48*u_mm"
+     ],
+     [
+      "26.07*u_mm",
+      "27.48*u_mm"
+     ],
+     [
+      "26.07*u_mm",
+      "23.52*u_mm"
+     ],
+     [
+      "26.67*u_mm",
+      "23.52*u_mm"
+     ],
+     [
+      "26.67*u_mm",
+      "20*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Hub Bearing R 6908 Profile",
+    "axis": "x",
+    "name": "Hub Bearing R 6908",
+    "body_name": "Hub Bearing R 6908"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Sun Bearing 6003 A Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "13.33754*u_mm",
+      "8.5*u_mm"
+     ],
+     [
+      "13.33754*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "13.93754*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "13.93754*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "13.33754*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "13.33754*u_mm",
+      "17.5*u_mm"
+     ],
+     [
+      "23.33754*u_mm",
+      "17.5*u_mm"
+     ],
+     [
+      "23.33754*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "22.73754*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "22.73754*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "23.33754*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "23.33754*u_mm",
+      "8.5*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Sun Bearing 6003 A Profile",
+    "axis": "x",
+    "name": "Sun Bearing 6003 A",
+    "body_name": "Sun Bearing 6003 A"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Sun Bearing 6003 B Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "23.3375*u_mm",
+      "8.5*u_mm"
+     ],
+     [
+      "23.3375*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "23.9375*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "23.9375*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "23.3375*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "23.3375*u_mm",
+      "17.5*u_mm"
+     ],
+     [
+      "33.3375*u_mm",
+      "17.5*u_mm"
+     ],
+     [
+      "33.3375*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "32.7375*u_mm",
+      "14.62*u_mm"
+     ],
+     [
+      "32.7375*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "33.3375*u_mm",
+      "11.38*u_mm"
+     ],
+     [
+      "33.3375*u_mm",
+      "8.5*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Sun Bearing 6003 B Profile",
+    "axis": "x",
+    "name": "Sun Bearing 6003 B",
+    "body_name": "Sun Bearing 6003 B"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Snap Ring L Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-41.93629*u_mm",
+      "8.1*u_mm"
+     ],
+     [
+      "-41.93629*u_mm",
+      "11*u_mm"
+     ],
+     [
+      "-40.93629*u_mm",
+      "11*u_mm"
+     ],
+     [
+      "-40.93629*u_mm",
+      "8.1*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Snap Ring L Profile",
+    "axis": "x",
+    "name": "Snap Ring L",
+    "body_name": "Snap Ring L"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Snap Ring R Profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "40.93629*u_mm",
+      "8.1*u_mm"
+     ],
+     [
+      "40.93629*u_mm",
+      "11*u_mm"
+     ],
+     [
+      "41.93629*u_mm",
+      "11*u_mm"
+     ],
+     [
+      "41.93629*u_mm",
+      "8.1*u_mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "Snap Ring R Profile",
+    "axis": "x",
+    "name": "Snap Ring R",
+    "body_name": "Snap Ring R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.344*u_in",
+    "height": "0.3937*u_in",
+    "base": [
+     "-0.2289*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Planet Bushing",
+    "body_name": "Planet Bushing"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "0.4137*u_in",
+    "base": [
+     "-0.2389*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Planet Bushing Bore",
+    "targets": [
+     "Planet Bushing"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.45*u_in",
+    "height": "0.03*u_in",
+    "base": [
+     "-0.2589*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Planet Washer L",
+    "body_name": "Planet Washer L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "0.05*u_in",
+    "base": [
+     "-0.2689*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Planet Washer L Bore",
+    "targets": [
+     "Planet Washer L"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.45*u_in",
+    "height": "0.03*u_in",
+    "base": [
+     "0.1648*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Planet Washer R",
+    "body_name": "Planet Washer R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "0.05*u_in",
+    "base": [
+     "0.1548*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Planet Washer R Bore",
+    "targets": [
+     "Planet Washer R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "0.75*u_in",
+    "base": [
+     "-0.4582*u_in",
+     "0.88583*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Planet Pin",
+    "body_name": "Planet Pin"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "bodies": [
+     "Planet",
+     "Planet Bushing",
+     "Planet Washer L",
+     "Planet Washer R",
+     "Planet Pin"
+    ],
+    "axis": "X",
+    "count": 5,
+    "name": "Planet Set x5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5*u_in",
+    "height": "0.0625*u_in",
+    "base": [
+     "1.3125*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Frame Tab Disc",
+    "body_name": "Frame Tab"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "0.0625*u_in",
+    "width": "0.75*u_in",
+    "height": "3*u_in",
+    "center": [
+     "1.34375*u_in",
+     0,
+     "1.5*u_in"
+    ],
+    "operation": "join",
+    "targets": [
+     "Frame Tab"
+    ],
+    "name": "Frame Tab Arm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "1.25*u_in",
+    "height": "0.2*u_in",
+    "base": [
+     "1.2625*u_in",
+     "0*u_in",
+     "0*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Frame Tab Bore",
+    "targets": [
+     "Frame Tab"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.177*u_in",
+    "height": "0.2*u_in",
+    "base": [
+     "1.2625*u_in",
+     "0.83909*u_in",
+     "0.48445*u_in"
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "name": "Frame Tab 8-32 Clear",
+    "targets": [
+     "Frame Tab"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Frame Tab 8-32 Clear"
+    ],
+    "axis": "X",
+    "count": 6,
+    "name": "Frame Tab 8-32 Clear x6"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      34.13125,
+      9.524999999999999,
+      76.19999999999999
+     ],
+     [
+      34.13125,
+      -9.524999999999999,
+      76.19999999999999
+     ]
+    ],
+    "radius": "0.125*u_in",
+    "name": "Frame Tab Corner Rounds"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.375*u_in",
+    "height": "0.25*u_in",
+    "base": [
+     "0.855*u_in",
+     "0*u_in",
+     "1.5*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Cap Screw Head",
+    "body_name": "Cap Screw 1/4-20"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "1.75*u_in",
+    "base": [
+     "-0.895*u_in",
+     "0*u_in",
+     "1.5*u_in"
+    ],
+    "axis": "X",
+    "operation": "join",
+    "name": "Cap Screw Shank",
+    "targets": [
+     "Cap Screw 1/4-20"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "bodies": [
+     "Cap Screw 1/4-20"
+    ],
+    "axis": "X",
+    "count": 3,
+    "name": "Cap Screws x3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.27*u_in",
+    "height": "0.075*u_in",
+    "base": [
+     "1.375*u_in",
+     "0.83909*u_in",
+     "0.48445*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Button Head",
+    "body_name": "Button Screw 8-32"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.164*u_in",
+    "height": "0.25*u_in",
+    "base": [
+     "1.125*u_in",
+     "0.83909*u_in",
+     "0.48445*u_in"
+    ],
+    "axis": "X",
+    "operation": "join",
+    "name": "Button Shank",
+    "targets": [
+     "Button Screw 8-32"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "bodies": [
+     "Button Screw 8-32"
+    ],
+    "axis": "X",
+    "count": 6,
+    "name": "Button Screws x6"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "0.25*u_in",
+    "height": "1.0937*u_in",
+    "base": [
+     "-0.5468*u_in",
+     "1.29904*u_in",
+     "0.75*u_in"
+    ],
+    "axis": "X",
+    "operation": "new",
+    "name": "Hub Dowel",
+    "body_name": "Hub Dowel"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "bodies": [
+     "Hub Dowel"
+    ],
+    "axis": "X",
+    "count": 3,
+    "name": "Hub Dowels x3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+[
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+-4.99872,
+2.5527,
+38.1
+],
+"path": [
+143,
+262
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+115,
+548
+],
+"override_text": "3\u00d7 1/4-20 UNC-2B THRU EQ SP ({value})"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+-4.99872,
+36.157916,
+19.05
+],
+"path": [
+143,
+262
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+255,
+535
+],
+"override_text": "3\u00d7 {value} REAM EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+-25.4,
+48.662336,
+8.36549
+],
+"path": [
+143,
+262
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+285,
+320
+],
+"override_text": "18\u00d7 {value} THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+-27.075,
+-36.30953,
+-36.30953
+],
+"path": [
+143,
+262
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+75,
+300
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+-27.075,
+-36.30953,
+-36.30953
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"centre": [
+-25.4,
+1.2192147,
+48.17502
+],
+"path": [
+143,
+262
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+40,
+448
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "ebyt8sa0203bm",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+-27.075,
+-36.30953,
+-36.30953
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"centre": [
+-4.99872,
+2.5527,
+38.1
+],
+"path": [
+143,
+262
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+52,
+438
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-28.575000000000003,
+20.035200440186056,
+17.1614319360594
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-25.4,
+35.610229582492146,
+-30.969551984270105
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+330,
+285
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-14.9987,
+2.4468929884697994,
+25.407544986963597
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-4.998719999999999,
+38.242543901889526,
+4.9340091485266395
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+360,
+285
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-28.575000000000003,
+20.035200440186056,
+17.1614319360594
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-26.9875,
+11.088845511297965,
+-15.768509969810609
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+330,
+275
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-13.888719999999998,
+0.8375888765341692,
+-39.73830767428064
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-4.998719999999999,
+38.242543901889526,
+4.9340091485266395
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+360,
+275
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-26.9875,
+11.088845511297965,
+-15.768509969810609
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-14.9987,
+2.4468929884697994,
+25.407544986963597
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+340,
+265
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"faces": {
+"a": {
+"point": [
+-28.575000000000003,
+20.035200440186056,
+17.1614319360594
+],
+"path": [
+143,
+262
+]
+},
+"b": {
+"point": [
+-4.998719999999999,
+38.242543901889526,
+4.9340091485266395
+],
+"path": [
+143,
+262
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+345,
+252
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+-20,
+0,
+19.9898
+],
+"path": [
+143,
+262
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+305,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+-27.8,
+0,
+18.4023
+],
+"path": [
+143,
+262
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+293,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+-10,
+0,
+31.75
+],
+"path": [
+143,
+262
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+385,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "6m2se6majtyfq",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+-15,
+0,
+44.99991
+],
+"path": [
+143,
+262
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+400,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+21.717,
+3.3782,
+38.1
+],
+"path": [
+143,
+265
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+520,
+552
+],
+"override_text": "3\u00d7 {value} THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+28.575,
+-38.551817884187095,
+-19.049999999999983
+],
+"path": [
+143,
+265
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+455,
+270
+],
+"override_text": "3\u00d7 {value} C'BORE"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+28.575,
+40.6527,
+0.0
+],
+"path": [
+143,
+265
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+640,
+560
+],
+"override_text": "3\u00d7 1/4-20 UNC-2B THRU EQ SP ({value})"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+28.575,
+-46.48880743402524,
+16.476789622901215
+],
+"path": [
+143,
+265
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+430,
+530
+],
+"override_text": "18\u00d7 {value} THRU EQ SP"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"radial": {
+"edge": {
+"point": [
+26.9,
+36.30953,
+-36.30953
+],
+"path": [
+143,
+265
+]
+},
+"diameter": true
+}
+},
+"decimals": 4,
+"text_to_mm": [
+662,
+290
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+26.9,
+36.30953,
+-36.30953
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"centre": [
+21.717,
+3.3782,
+38.1
+],
+"path": [
+143,
+265
+]
+},
+"direction": "vertical"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+425,
+438
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "avgb3rsatjq0h",
+"kind": {
+"linear": {
+"a": {
+"centre": [
+26.9,
+36.30953,
+-36.30953
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"centre": [
+28.575,
+49.39411,
+0.0
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+590,
+285
+],
+"override_text": "R{value} BC"
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+5.0012599999999985,
+-38.23067287813236,
+-5.357348056385721
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+10.795000000000002,
+26.41794897889079,
+-13.667584454478378
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+725,
+285
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+21.716999999999995,
+-0.26381691587114686,
+33.01623485761307
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+28.574999999999992,
+-2.4353876335033915,
+-36.374723369501474
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+760,
+285
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+5.0012599999999985,
+-38.23067287813236,
+-5.357348056385721
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+13.891259999999996,
+-0.536840797266527,
+-39.87541285688663
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+730,
+275
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+25.400000000000006,
+-31.01179279635818,
+35.68755565428375
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+28.574999999999992,
+-2.4353876335033915,
+-36.374723369501474
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+765,
+275
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+14.67104,
+26.226297581672462,
+-13.566219300144587
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+28.574999999999992,
+-2.4353876335033915,
+-36.374723369501474
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+752,
+265
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"faces": {
+"a": {
+"point": [
+5.0012599999999985,
+-38.23067287813236,
+-5.357348056385721
+],
+"path": [
+143,
+265
+]
+},
+"b": {
+"point": [
+28.574999999999992,
+-2.4353876335033915,
+-36.374723369501474
+],
+"path": [
+143,
+265
+]
+},
+"direction": "horizontal"
+}
+},
+"decimals": 4,
+"line_through_mm": [
+745,
+252
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+20,
+0,
+30.99816
+],
+"path": [
+143,
+265
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+790,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+12,
+0,
+28.575
+],
+"path": [
+143,
+265
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+805,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+8,
+0,
+31.75
+],
+"path": [
+143,
+265
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+705,
+400
+]
+}
+},
+{
+"command": "drawing.dimension.add",
+"params": {
+"view": "4w3gwpsk80wds",
+"kind": {
+"cylinder": {
+"face": {
+"point": [
+15,
+0,
+44.99991
+],
+"path": [
+143,
+265
+]
+}
+}
+},
+"decimals": 4,
+"line_through_mm": [
+690,
+400
+]
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "4 Hub Halves"
+},
+"at": [
+160,
+225
+],
+"align": "centre",
+"content": "ITEM 10  LEFT HUB HALF  D1000-4-1\n1 REQ'D  ALUMINUM\nDOWEL HOLES MIDWAY BETWEEN TAPPED HOLES\nONE SPOKE HOLE ON EACH TAPPED HOLE AXIS"
+}
+},
+{
+"command": "drawing.note.add",
+"params": {
+"anchor": {
+"sheet": "4 Hub Halves"
+},
+"at": [
+560,
+225
+],
+"align": "centre",
+"content": "ITEM 11  RIGHT HUB HALF  D1000-4-2\n1 REQ'D  ALUMINUM\nDOWEL HOLES MIDWAY BETWEEN C'BORES\n1/4-20 JACK SCREW HOLES 90\u00b0 FROM C'BORES\nONE SPOKE HOLE ON EACH JACK SCREW AXIS"
+}
+}
+]
