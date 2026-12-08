@@ -72,14 +72,10 @@
     {
       "bom_type": "normal",
       "components": [
-        192,
-        195,
-        198,
-        201,
-        204
+        192
       ],
       "count": 5,
-      "definition": "Planet Bushing; Planet Bushing (2); Planet Bushing (3); Planet Bushing (4); Planet Bushing (5)",
+      "definition": "Planet Bushing",
       "description": "BUSHING, 0.344 OD × 0.250 ID × 0.395",
       "finish": "",
       "item": 4,
@@ -99,19 +95,10 @@
     {
       "bom_type": "normal",
       "components": [
-        207,
-        210,
-        213,
-        216,
-        219,
-        222,
-        225,
-        228,
-        231,
-        234
+        207
       ],
       "count": 10,
-      "definition": "Planet Washer L; Planet Washer L (2); Planet Washer L (3); Planet Washer L (4); Planet Washer L (5); Planet Washer R; Planet Washer R (2); Planet Washer R (3); Planet Washer R (4); Planet Washer R (5)",
+      "definition": "Planet Washer",
       "description": "WASHER, THRUST, 0.450 OD × 0.250 ID × 0.030",
       "finish": "",
       "item": 5,
@@ -155,14 +142,10 @@
     {
       "bom_type": "normal",
       "components": [
-        240,
-        243,
-        246,
-        249,
-        252
+        240
       ],
       "count": 5,
-      "definition": "Planet; Planet (2); Planet (3); Planet (4); Planet (5)",
+      "definition": "Planet Gear",
       "description": "GEAR, SPUR, QTC 15T, MODIFIED",
       "finish": "",
       "item": 7,
@@ -276,12 +259,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        267,
-        270,
-        273
+        267
       ],
       "count": 3,
-      "definition": "Frame Bearing L 6203; Frame Bearing R 6203; Hub Bearing L 6203",
+      "definition": "Bearing 6203",
       "description": "BEARING, BALL, 17 X 40 X 12, SST",
       "finish": "",
       "item": 12,
@@ -301,11 +282,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        276,
-        279
+        276
       ],
       "count": 2,
-      "definition": "Sun Bearing 6003 A; Sun Bearing 6003 B",
+      "definition": "Bearing 6003",
       "description": "BEARING, BALL, 17 X 35 X 10, SST",
       "finish": "",
       "item": 13,
@@ -328,7 +308,7 @@
         282
       ],
       "count": 1,
-      "definition": "Hub Bearing R 6908",
+      "definition": "Bearing 6908",
       "description": "BEARING, BALL, 40 X 62 X 12, SST",
       "finish": "",
       "item": 14,
@@ -348,12 +328,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        285,
-        288,
-        291
+        285
       ],
       "count": 3,
-      "definition": "Cap Screw 1/4-20; Cap Screw 1/4-20 (2); Cap Screw 1/4-20 (3)",
+      "definition": "Cap Screw 1/4-20",
       "description": "SCREW, SOC HD CAP, 1/4-20 X 1 3/4",
       "finish": "",
       "item": 15,
@@ -373,15 +351,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        294,
-        297,
-        300,
-        303,
-        306,
-        309
+        294
       ],
       "count": 6,
-      "definition": "Button Screw 8-32; Button Screw 8-32 (2); Button Screw 8-32 (3); Button Screw 8-32 (4); Button Screw 8-32 (5); Button Screw 8-32 (6)",
+      "definition": "Button Screw 8-32",
       "description": "SCREW, BUTTON HD, 8-32 X 1/4",
       "finish": "",
       "item": 16,
@@ -401,14 +374,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        312,
-        315,
-        318,
-        321,
-        324
+        312
       ],
       "count": 5,
-      "definition": "Planet Pin; Planet Pin (2); Planet Pin (3); Planet Pin (4); Planet Pin (5)",
+      "definition": "Planet Pin",
       "description": "DOWEL PIN, 1/4 X 3/4 (PLANET PIN)",
       "finish": "",
       "item": 17,
@@ -428,12 +397,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        327,
-        330,
-        333
+        327
       ],
       "count": 3,
-      "definition": "Hub Dowel; Hub Dowel (2); Hub Dowel (3)",
+      "definition": "Hub Dowel",
       "description": "DOWEL PIN, 1/4 X 1 (HUB DOWEL)",
       "finish": "",
       "item": 18,
@@ -453,11 +420,10 @@
     {
       "bom_type": "purchased",
       "components": [
-        336,
-        339
+        336
       ],
       "count": 4,
-      "definition": "Snap Ring L; Snap Ring R",
+      "definition": "Snap Ring",
       "description": "SNAP RING, EXTERNAL, 17 MM SHAFT",
       "finish": "",
       "item": 19,

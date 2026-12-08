@@ -1,0 +1,6 @@
+# Show SolidCraft files as text in git diff. Needs, once per computer:
+#   git config --global diff.solidcraft.textconv "solidcraft-cli textconv"
+*.sc diff=solidcraft
+*.scprt diff=solidcraft
+*.scasm diff=solidcraft
+*.scdwg diff=solidcraft

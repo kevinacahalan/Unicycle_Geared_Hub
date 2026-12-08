@@ -1,3 +1,6 @@
 # SolidCraft lock and backup files
 .~*.lock
 *.sc.bak
+*.scprt.bak
+*.scasm.bak
+*.scdwg.bak
