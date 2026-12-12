@@ -125,6 +125,14 @@ five-sheet drawing is saved inside it, under Drawings. Each part is its own
 file in [`cad/parts/`](cad/parts/), used as many times as the hub needs it, so
 changing a part changes every copy and the drawing with it.
 
+[`exports/Unicycle_Geared_Hub.sc`](exports/Unicycle_Geared_Hub.sc) is a
+**generated** copy of the whole design in one SolidCraft file (every part, the
+joints and the drawing), packaged from the `.scasm` for SolidCraft Workshop,
+which takes single files. It is not the source: changes are made in the `.scasm`
+and its parts, and the `.sc` is regenerated from them. You can open the `.sc`
+and work from it, but edits there won't come back to this repository, so start
+from the `.scasm` if you can.
+
 You do not need SolidCraft for the exports:
 
 - [`exports/Unicycle_Geared_Hub.step`](exports/Unicycle_Geared_Hub.step): the
@@ -176,8 +184,9 @@ README.md
 cad/                         SolidCraft model
   Unicycle_Geared_Hub.scasm    the assembly and its drawing (open this)
   parts/                       one .scprt file per part
-exports/                     files for people without SolidCraft
+exports/                     generated files; don't edit these
   Unicycle_Geared_Hub.step     3D model
+  Unicycle_Geared_Hub.sc       one-file copy for SolidCraft Workshop
   drawings/                    D1000.pdf, a PNG per sheet, bill of materials
 images/                      pictures for this README, rendered from the model
 greg-harper/                 Greg Harper's original drawings and photos
