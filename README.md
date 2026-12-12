@@ -17,11 +17,8 @@ from his drawings.
 On a normal unicycle the pedals are fixed to the wheel, so the wheel's size sets
 the speed. Greg wanted a higher gear without a bigger wheel. In his words, the
 hub was built to "gear up the wheel revolution to crank revolution ratio".
-
-> The gear ratio is 1.5 to 1 … for every revolution of the pedal cranks, the
-> wheel will make 1.5 revolutions.
->
-> — Greg Harper
+The ratio is 1.5:1, so each turn of the cranks turns the wheel one and a half
+times.
 
 With the hub in a 24″ wheel, the unicycle rides like a 36″: the same speed and
 pedalling effort, with a smaller and nimbler wheel. Greg set a few rules for the design:
@@ -188,8 +185,7 @@ greg-harper/                 Greg Harper's original drawings and photos
 
 ## Credits
 
-The geared hub is **Greg Harper's design**. He worked it out, drew it,
-machined it and showed it to riders in 2002, and his drawings and photos are what made the
-CAD model possible. The original material is from his website,
+The geared hub is **Greg Harper's design**, and his drawings and photos are
+what made the CAD model possible. The original material is from his website,
 [staff.washington.edu/gharper](http://staff.washington.edu/gharper/).
 The hub photos are by Greg and Karen Harper.
