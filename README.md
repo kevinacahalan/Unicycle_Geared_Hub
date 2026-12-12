@@ -122,9 +122,9 @@ March 2002). The units are inches on the drawings and millimetres in the model.
 The gears are rigged to turn: driving the **Crank** joint turns the wheel 1.5×
 and spins each planet, as on the real hub.
 
-It is a SolidCraft 0.58 linked design. To look at it,
-open [`cad/Unicycle_Geared_Hub.scasm`](cad/Unicycle_Geared_Hub.scasm), and open
-[`cad/D1000.scdwg`](cad/D1000.scdwg) for the drawings. Each part is its own
+It is a SolidCraft 0.62 linked design. To look at it,
+open [`cad/Unicycle_Geared_Hub.scasm`](cad/Unicycle_Geared_Hub.scasm); the
+five-sheet drawing is saved inside it, under Drawings. Each part is its own
 file in [`cad/parts/`](cad/parts/), used as many times as the hub needs it, so
 changing a part changes every copy and the drawing with it.
 
@@ -177,8 +177,7 @@ These are copied from his site in case it goes offline. The folder
 ```text
 README.md
 cad/                         SolidCraft model
-  Unicycle_Geared_Hub.scasm    the assembly (open this)
-  D1000.scdwg                  the five-sheet drawing
+  Unicycle_Geared_Hub.scasm    the assembly and its drawing (open this)
   parts/                       one .scprt file per part
 exports/                     files for people without SolidCraft
   Unicycle_Geared_Hub.step     3D model
