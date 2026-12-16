@@ -181,6 +181,7 @@ These are copied from his site in case it goes offline. The folder
 
 ```text
 README.md
+LICENSE                      CC0 1.0 (public domain)
 cad/                         SolidCraft model
   Unicycle_Geared_Hub.scasm    the assembly and its drawing (open this)
   parts/                       one .scprt file per part
@@ -198,3 +199,16 @@ The geared hub is **Greg Harper's design**, and his drawings and photos are
 what made the CAD model possible. The original material is from his website,
 [staff.washington.edu/gharper](http://staff.washington.edu/gharper/).
 The hub photos are by Greg and Karen Harper.
+
+Greg made his drawings public over 20 years ago so that anyone could use them,
+change the design, build it or put it into production. In December 2026 he gave
+permission for this model to be shared, under whatever licence suits it.
+
+## Licence
+
+Everything in this repository, including Greg Harper's original drawings and
+photos in [`greg-harper/`](greg-harper/), is dedicated to the public domain
+under [CC0 1.0 Universal](LICENSE). Anyone may use, change, share, build and
+sell it, for any purpose, without asking. Greg made his drawings public so that
+anyone could do exactly that. Credit is not required, but please name Greg
+Harper as the hub's designer.

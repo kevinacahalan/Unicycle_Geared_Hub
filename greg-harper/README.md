@@ -5,6 +5,11 @@ Everything in this folder is Greg Harper's work. It was copied from his website,
 not lost if the site ever goes offline. All credit belongs to Greg Harper.
 The hub photos are credited on his site to Greg and Karen Harper.
 
+Greg made these public so that anyone could use them, change the design, build
+it or put it into production, and in December 2026 he confirmed that they could
+be shared here. Like the rest of this repository, they are public domain under
+[CC0 1.0](../LICENSE).
+
 The files keep the names they have on his site.
 
 ## Drawings
